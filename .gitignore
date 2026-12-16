@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Private planning docs
+PROJECT_BRIEF.md
+TECH_SPEC.md
