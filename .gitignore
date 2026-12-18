@@ -225,3 +225,7 @@ __marimo__/
 # Private planning docs
 PROJECT_BRIEF.md
 TECH_SPEC.md
+
+# Bowsprit generated data & benchmark outputs
+/data/
+/results/
